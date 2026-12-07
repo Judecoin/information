@@ -65,5 +65,9 @@ This folder contains Judecoin news, community notices, Lab updates, and technica
 - **2026-11-05** · News · [Judecoin Lab update #20261105](./Judecoin%20Lab%20update-20261105.md)
 - **2026-11-22** · News · [Judecoin Lab update #20261122](./Judecoin%20Lab%20update-20261122.md)
 
+## December 2026
+
+- **2026-12-07** · News · [Judecoin Lab update #20261207](./Judecoin%20Lab%20update-20261207.md)
+
 
 
