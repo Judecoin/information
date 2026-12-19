@@ -170,7 +170,7 @@ Outputs:
 Example:
 
 ```
-$ curl http://127.0.0.1:16061/json_rpc -d '{"jsonrpc":"2.0","id":"0","method":"get_block_template","params":{"wallet_address":"JDSPuG3AaCReEAyjkSviGsKhJ8uNHScYjfZWgA1t7bp48uVqr2k5MJQ8wJRCFP6LASHLcKNWxxMiWGAS7hWr3WopURSGBET","reserve_size":60}' -H 'Content-Type: application/json'
+$ curl http://127.0.0.1:16061/json_rpc -d '{"jsonrpc":"2.0","id":"0","method":"get_block_template","params":{"wallet_address":"JDSPuG3AaCReEAyjkSviGsKhJ8uNHScYjfZWgA1t7bp48uVqr2k5MJQ8wJRCFP6LASHLcKNWxxMiWGAS7hWr3WopURSGBET","reserve_size":60}}' -H 'Content-Type: application/json'
 
 {
   "id": "0",
