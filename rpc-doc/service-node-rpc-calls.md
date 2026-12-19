@@ -35,7 +35,7 @@ Get the quorum state which is the list of public keys of the nodes who are votin
     }
 ```
 
-Nodes have been omitted with “...” for brevity in nodes\_to\_test and quorum\_nodes.
+Nodes have been omitted with "..." for brevity in nodes\_to\_test and quorum\_nodes.
 
 **Inputs**
 
@@ -60,7 +60,7 @@ Get the required amount of JUDE to become a Judecoin Service Node at the queried
 **Testnet Example**
 
 ```text
-    curl -X POST http://127.0.0.1:16061/json_rpc -d '{"jsonrpc":"2.0","id":"0","method":"get_staking_requirement", "params": {“height”: 111111}}' -H 'Content-Type: application/json'
+    curl -X POST http://127.0.0.1:16061/json_rpc -d '{"jsonrpc":"2.0","id":"0","method":"get_staking_requirement", "params": {"height": 111111}}' -H 'Content-Type: application/json'
 ```
 
 **Result**
@@ -128,7 +128,7 @@ Get the metadata currently associated with the queried Service Node public keys 
 **Testnet Example**
 
 ```text
-    curl -X POST http://127.0.0.1:16061/json_rpc -d '{"jsonrpc":"2.0","id":"0","method":"get_service_nodes", “params”: {“service_node_pubkeys”: []}}' -H 'Content-Type: application/json'
+    curl -X POST http://127.0.0.1:16061/json_rpc -d '{"jsonrpc":"2.0","id":"0","method":"get_service_nodes", "params": {"service_node_pubkeys": []}}' -H 'Content-Type: application/json'
 ```
 
 **Result**
