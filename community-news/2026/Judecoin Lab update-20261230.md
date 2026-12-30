@@ -5,6 +5,7 @@ Date: December 30, 2026
 Category: News
 
 The Android version of Palm Wallet has been updated; due to the specific requirements of the iOS platform, the iOS version of Palm Wallet will be released a few days later.
+
 Release Notes
 
 - Upgraded the underlying framework and improved UI compatibility: Updated project configuration and dependencies, and fixed style mismatches introduced by the framework upgrade.
