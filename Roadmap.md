@@ -72,6 +72,9 @@ By implementing optimizations and protocol upgrades, atomic interchange technolo
 
 - ✅ Complete PoW + PoS
 - ✅ Proof of Stake
+
+## 2027
+
 - 🛃 Instant Transactions
 - 🛃 Judecoin <-> Ethereum atomic swaps
 - 🛃 Wallet synchronization across nodes written in different development languages
