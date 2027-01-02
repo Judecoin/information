@@ -52,7 +52,7 @@ Judecoin is designed for users who want private digital money, direct settlement
 
 ## Proof of Stake and Service Nodes
 
-Judecoin is supported by Proof of Stake and Judecoin Service Nodes.
+Judecoin completed its transition from Proof of Work to Pulse Proof of Stake on October 22, 2026, at block 882,300. Service Nodes now produce blocks on the original blockchain, preserving all existing balances and transaction history without requiring a token swap or asset migration.
 
 Service Nodes provide underlying support for the Judecoin network. They help strengthen network availability, scalability, and decentralized infrastructure while allowing operators and participants to receive rewards according to the network rules.
 

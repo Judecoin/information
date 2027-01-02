@@ -108,7 +108,7 @@ The Judecoin protocol ensures that no more than 87 million coins will exist.
 
 Governments may keep printing money, increasing supply and reducing the value of everyone’s savings.
 
-Judecoin has a constant supply and therefore represents a scarce digital currency with a known fixed supply.
+New JUDE enters circulation through protocol-defined block rewards, subject to a maximum supply of 87 million JUDE.
 
 JUDE is not controlled by central banks or political authorities. Its supply is defined by protocol.
 
@@ -146,9 +146,9 @@ Judecoin supports a future where people can hold, send, and receive value freely
 
 ### Q13. Low cost
 
-Judecoin adopts blockchain atomic swap technology, supporting online and offline cross-chain transactions with very low cost or even free transfer.
+Judecoin enables direct private payments without traditional payment intermediaries. Atomic swaps can also facilitate cross-chain exchanges without a centralized custodian. Network fees may apply.
 
-If merchants want to convert Judecoin into fiat currency, such as US dollars, they can do so through a commercial processor, usually at a much lower cost than traditional credit card processing.
+Merchants can receive JUDE directly into their own wallets. Conversion into fiat currency depends on the availability of supported exchanges or payment service providers in their jurisdiction.
 
 Judecoin gives businesses a low-cost digital payment option for global users.
 
